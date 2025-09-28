@@ -1,0 +1,327 @@
+/* Estilo general para el contenedor principal */
+main.container {
+    padding: 2.5rem 1.5rem 2.5rem 1.5rem;
+    background-color: #F4F1EE;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+/* removed extra closing brace */
+
+/* Encabezado del dashboard */
+.dashboard-header {
+    margin-bottom: 2rem;
+}
+
+.dashboard-header h2 {
+    font-size: 2rem;
+    margin: 0;
+    color: #2E2E2E; 
+}
+
+.dashboard-header p {
+    font-size: 1rem;
+    color: #8B5E3C; 
+}
+
+/* Tarjetas del dashboard */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.card {
+    background-color: #FAFAF8; 
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(74, 124, 89, 0.1); 
+    text-align: center;
+    transition: transform 0.2s ease;
+    border-left: 6px solid #8B5E3C; /* barra decorativa */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    margin-top: 40px;
+    margin-bottom: 32px;
+}
+.chart-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 28px 18px 22px 18px;
+    box-shadow: 0 4px 16px rgba(77,119,78,0.08);
+    min-width: 0;
+}
+.chart-card h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2e2e2e;
+    font-size: 1.15em;
+}
+.chart-card canvas {
+    max-width: 100% !important;
+    height: 320px !important;
+}
+@media (max-width: 900px) {
+    .charts {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .charts {
+        gap: 18px;
+    }
+    .card, .chart-card {
+        padding: 18px 8px 14px 8px;
+    }
+    .chart-card canvas {
+        height: 220px !important;
+    }
+}
+}
+
+.actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.action-btn {
+    display: block;
+    background-color: #4A7C59; 
+    color: #FAFAF8; 
+    text-align: center;
+    padding: 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.action-btn:hover {
+    background-color: #7BA05B; 
+}
+
+.footer {
+    background-color: #4A7C59; 
+    color: #FAFAF8; 
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+
+.footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-text {
+    margin: 0;
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+    color: #DDE5D2; 
+    text-decoration: none;
+    margin: 0 0.3rem;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #8B5E3C; 
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: #FAFAF8;
+    border: 1px solid #ccc;
+}
+
+.table th, .table td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.table th {
+    background-color: #4A7C59;
+    color: #fff;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    background-color: #4A7C59;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #7BA05B;
+}
+
+.btn-danger {
+    background-color: #8B5E3C;
+}
+
+.btn-danger:hover {
+    background-color: #A06E4E;
+}
+
+.btn.cancel {
+    background-color: #888;
+}
+
+.form-row {
+    margin-bottom: 1rem;
+}
+
+/* Estilo para la navbar */
+.navbar {
+    background: #4d774e;
+    padding: 0.5rem 0;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.navbar-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.navbar-list li {
+    margin: 0;
+}
+.navbar-list a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+.navbar-list a:hover, .navbar-list a.active {
+    background: #355c3a;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f1ed;
+  color: #333;
+  margin: 0;
+}
+
+h1 {
+  color: #2e2e2e;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 28px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(77,119,78,0.08);
+    padding: 28px 18px 22px 18px;
+    text-align: center;
+    border-left: 7px solid #4d774e;
+    transition: box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card:hover {
+    box-shadow: 0 8px 24px rgba(77,119,78,0.13);
+}
+
+.card h3 {
+    color: #3e3e3e;
+    font-size: 1.25em;
+    margin-bottom: 0.5em;
+}
+
+.card p {
+    font-size: 1.35em;
+    margin: 10px 0 18px 0;
+    color: #6b4f4f;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 20px;
+    background: #4d774e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1em;
+    margin-top: auto;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 6px rgba(77,119,78,0.07);
+}
+
+.btn:hover {
+    background: #2e462e;
+    box-shadow: 0 4px 12px rgba(77,119,78,0.13);
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.chart-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.chart-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2e2e2e;
+}
